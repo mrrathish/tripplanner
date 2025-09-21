@@ -1,2 +1,4 @@
 # tripplanner
-Trop Planner Hackathon 
+# tripplanner
+# tripplanner
+# tripplanner

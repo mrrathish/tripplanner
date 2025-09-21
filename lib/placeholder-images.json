@@ -1,0 +1,29 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "dining-restaurant",
+      "description": "A cozy restaurant with warm lighting.",
+      "imageUrl": "https://picsum.photos/seed/10/600/400",
+      "imageHint": "restaurant interior"
+    },
+    {
+      "id": "hiking-trail",
+      "description": "A sunlit path through a lush green forest.",
+      "imageUrl": "https://picsum.photos/seed/20/600/400",
+      "imageHint": "forest trail"
+    },
+    {
+      "id": "stargazing-spot",
+      "description": "A clear night sky full of stars over a mountain silhouette.",
+      "imageUrl": "https://picsum.photos/seed/30/600/400",
+      "imageHint": "night sky"
+    },
+    {
+      "id": "bonfire-event",
+      "description": "A group of people gathered around a crackling bonfire at night.",
+      "imageUrl": "https://picsum.photos/seed/40/600/400",
+      "imageHint": "bonfire music"
+    }
+  ]
+}
